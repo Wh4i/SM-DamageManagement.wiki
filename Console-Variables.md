@@ -1,10 +1,13 @@
 # Contents
 * [**v2.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables/#v20)
   * [**v2.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables#v200)
+  * [**v2.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables#v20x)
 * [**v1.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables/#v10)
   * [**v1.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables#v100)
 
 # _**v2.0**_
+* # v2.0.x
+## **Coming Soon**
 * # v2.0.0
 ConVars | Description | Default Value
 ----- | ------ | ------
