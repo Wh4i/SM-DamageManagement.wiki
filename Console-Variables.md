@@ -7,7 +7,7 @@
 
 # _**v2.0**_
 * # v2.0.x
-## > **Coming Soon**
+### > **Coming Soon**
 * # v2.0.0
 ConVars | Description | Default Value
 ----- | ------ | ------
