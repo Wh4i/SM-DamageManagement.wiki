@@ -1,5 +1,5 @@
 # Contents
-* [**v1.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/#v100)
+* [**v1.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables#v100)
 
 # v1.0.0
 ConVars | Description | Default Value
