@@ -1,4 +1,9 @@
-# **v1.0.0**
+# **_Contents_**
+* [**v1.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#v100)
+   * [**Comands List**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-list)
+   * [**Comands Description**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-description)
+
+# **_v1.0.0_**
 * # Commands List
 > Name | Usage | Usage2 | Flags
 > ---- | ----- | ------ | ------ |
