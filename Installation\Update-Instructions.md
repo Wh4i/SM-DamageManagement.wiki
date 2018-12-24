@@ -4,5 +4,6 @@
 * **OPTIONAL :** Put the new **.sp** file on _**tf\addons\sourcemod\scriptings**_. Now you can edit or/and (re)compile it
 
 # **How to Install:**
+* Install [**[INC] Multi Colors**](https://forums.alliedmods.net/showthread.php?t=247770)
 * Put the **.smx** file on _**tf\addons\sourcemod\plugins**_
 * **OPTIONAL :** Put the **.sp** file on _**tf\addons\sourcemod\scriptings**_. Now you can edit or/and (re)compile it
