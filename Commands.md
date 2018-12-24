@@ -1,5 +1,5 @@
 # **v1.0.0**
-* # Commands Description
+* # Commands List
 > Name | Usage | Usage2 | Flags
 > ---- | ----- | ------ | ------ |
 > sm_dmgmult | **\<target\>** **\<value\>** | **\<value\>** | **Slay** (f)
