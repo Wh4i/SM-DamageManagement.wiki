@@ -1,7 +1,7 @@
 # **_Contents_**
 * [**v2.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#v20)
   * [**v2.0.x**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#v20x)
-    *[**Coming Soon**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#-coming-soon)
+    * [**Coming Soon**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#-coming-soon)
   * [**v2.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#v200)
     * [**Comands List**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-list)
     * [**Comands Description**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-description)
