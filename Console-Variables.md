@@ -5,7 +5,7 @@
 # v2.0.0
 ConVars | Description | Default Value
 ----- | ------ | ------
-**sm_damagemanage_version** | The plugin version (Do not change) | **2.0.0**
+**sm_damagemanage_version** | The plugin version **(Do not change)** | **2.0.0**
 **sm_damagemult_enable** | Enable/Disable the plugin | **1**
 **sm_damagemanage_enable** | Default damage multiplier did for all players | **1**
 **sm_damageweakmult_default** | Default damage multiplier received for all players | **1**
@@ -14,6 +14,6 @@ ConVars | Description | Default Value
 # v1.0.0
 ConVars | Description | Default Value
 ----- | ------ | ------
-**sm_damagemult_version** | The plugin version (Do not change) | **1.0.0**
+**sm_damagemult_version** | The plugin version **(Do not change)** | **1.0.0**
 **sm_damagemult_enable** | Enable/Disable the plugin | **1**
 **sm_damagemult_default** | Default damage multiplier did for all players | **1**
