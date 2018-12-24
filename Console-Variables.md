@@ -1,8 +1,11 @@
 # Contents
-* [**v2.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables#v200)
-* [**v1.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables#v100)
+* [**v2.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables/#v20)
+  * [**v2.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables#v200)
+* [**v1.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables/#v10)
+  * [**v1.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/Console-Variables#v100)
 
-# v2.0.0
+# _**v2.0**_
+* # v2.0.0
 ConVars | Description | Default Value
 ----- | ------ | ------
 **sm_damagemanage_version** | The plugin version **(Do not change)** | **2.0.0**
@@ -11,7 +14,8 @@ ConVars | Description | Default Value
 **sm_damageweakmult_default** | Default damage multiplier received for all players | **1**
 **sm_negativedamage_enable** | Enable/Disable negative damage become his opposite | **1**
 
-# v1.0.0
+# _**v1.0**_
+* # v1.0.0
 ConVars | Description | Default Value
 ----- | ------ | ------
 **sm_damagemult_version** | The plugin version **(Do not change)** | **1.0.0**
