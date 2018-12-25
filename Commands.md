@@ -74,48 +74,48 @@
 ### Damage Additionnal
 > **Name** | **Description** 
 > ---- | ----- 
-> **sm_dmgadd** | Add damage did of a player
-> **sm_dmgweakadd** | Add the damage received of a player
-> **sm_dmgresetadd** | Reset the damage additionnal did of a player
-> **sm_dmgweakresetadd** | Reset the damage additionnal received of a player
-> **sm_dmgresetalladd** | Reset All damage (did/received) additionnal of a player
-> **sm_getdmgadd** | Get the damage additionnal did of a player
-> **sm_getdmgweakadd** | Get the damage additionnal received of a player
+> [**sm_dmgadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal) | Add damage did of a player
+> [**sm_dmgweakadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal) | Add the damage received of a player
+> [**sm_dmgresetadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal) | Reset the damage additionnal did of a player
+> [**sm_dmgweakresetadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal) | Reset the damage additionnal received of a player
+> [**sm_dmgresetalladd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal) | Reset All damage (did/received) additionnal of a player
+> [**sm_getdmgadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal) | Get the damage additionnal did of a player
+> [**sm_getdmgweakadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal) | Get the damage additionnal received of a player
 
 ### Damage Multiplier
 > **Name** | **Description** 
 > ---- | ----- 
-> **sm_dmgmult** | Multiply the damage did of a player
-> **sm_dmgweakmult** | Multiply the damage received of a player
-> **sm_dmgresetmult** | Reset the damage multiplier did of a player
-> **sm_dmgweakresetmult** | Reset the damage multiplier received of a player
-> **sm_dmgresetallmult** | Reset All damage (did/received) multiplier of a player
-> **sm_getdmgmult** | Get the damage multiplier did of a player
-> **sm_getdmgweakmult** | Get the damage multiplier received of a player
+> [**sm_dmgmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier) | Multiply the damage did of a player
+> [**sm_dmgweakmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier) | Multiply the damage received of a player
+> [**sm_dmgresetmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier) | Reset the damage multiplier did of a player
+> [**sm_dmgweakresetmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier) | Reset the damage multiplier received of a player
+> [**sm_dmgresetallmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier) | Reset All damage (did/received) multiplier of a player
+> [**sm_getdmgmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier) | Get the damage multiplier did of a player
+> [**sm_getdmgweakmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier) | Get the damage multiplier received of a player
 
 ### Both
 > **Name** | **Description** 
 > ---- | ----- 
-> **sm_dmgresetall** | Reset All damage (did/received) multiplier/additionnal of a player
+> [**sm_dmgresetall**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#both) | Reset All damage (did/received) multiplier/additionnal of a player
 
 * ## Weapons [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
 ### Damage Additionnal
 > **Name** | **Description** 
 > ---- | ----- 
-> **sm_dmgweaponadd** | Add damage of a weapon
-> **sm_dmgweaponresetadd** | Reset the damage additionnal of a weapon
-> **sm_dmgweaponresetalladd** | Reset the damage additionnal of **ALL** weapons
-> **sm_getdmgweaponadd** | Get the damage additionnal of a weapon
+> [**sm_dmgweaponadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-1) | Add damage of a weapon
+> [**sm_dmgweaponresetadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-1) | Reset the damage additionnal of a weapon
+> [**sm_dmgweaponresetalladd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-1) | Reset the damage additionnal of **ALL** weapons
+> [**sm_getdmgweaponadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-1) | Get the damage additionnal of a weapon
 
 ### Damage Multiplier
 > **Name** | **Description** 
 > ---- | ----- 
-> **sm_dmgweaponmult** | Multiply the damage of a weapon
-> **sm_dmgweaponresetmult** | Reset the damage multiplier of a weapon
-> **sm_dmgweaponresetallmult** | Reset the damage multiplier of **ALL** weapons
-> **sm_getdmgweaponmult** | Get the damage multiplier of a weapon
+> [**sm_dmgweaponmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier-1) | Multiply the damage of a weapon
+> [**sm_dmgweaponresetmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier-1) | Reset the damage multiplier of a weapon
+> [**sm_dmgweaponresetallmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier-1) | Reset the damage multiplier of **ALL** weapons
+> [**sm_getdmgweaponmult**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier-1) | Get the damage multiplier of a weapon
 
 ### Both
 > **Name** | **Description** 
 > ---- | ----- 
-> **sm_dmgweaponresetall** | Reset the damage multiplier/additionnal of **ALL** weapons
+> [**sm_dmgweaponresetall**]((https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#both-1) | Reset the damage multiplier/additionnal of **ALL** weapons
