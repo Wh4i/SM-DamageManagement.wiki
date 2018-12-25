@@ -6,8 +6,8 @@
     * [**Players**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#players--1)
     * [**Weapons**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#weapons--1)
 
-* # ``Commands List``
-## Players [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
+# [``Commands List``](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-description)
+* ## Players [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
 > **Name** | **Usage** | **Usage2** | **Flags**
 > ---- | ----- | ------ | ------ |
 > **sm_dmgadd** | **\<target\>** **\<value\>** | **\<value\>** | **Slay** (f)
@@ -32,7 +32,7 @@
 > ---- | ----- | ------ | ------ |
 > **sm_dmgresetall** | **\<target\>** | **\<nothing\>** | **Slay** (f)
 
-## Weapons [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
+* ## Weapons [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
 > **Name** | **Usage** | **Usage2** | **Flags**
 > ---- | ----- | ------ | ------ |
 > **sm_dmgweaponadd** | **\<weapon classname\>** **\<value\>** | - | **Slay** (f)
@@ -51,8 +51,8 @@
 > ---- | ----- | ------ | ------ |
 > **sm_dmgweaponresetall** | - | - | **Slay** (f)
 
-* # ``Commands Description``
-## Players [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
+# [``Commands Description``](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-list)
+* ## Players [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
 > **Name** | **Description** 
 > ---- | ----- 
 > **sm_dmgadd** | Add damage did of a player
@@ -77,7 +77,7 @@
 > ---- | ----- 
 > **sm_dmgresetall** | Reset All damage (did/received) multiplier/additionnal of a player
 
-## Weapons [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
+* ## Weapons [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
 > **Name** | **Description** 
 > ---- | ----- 
 > **sm_dmgweaponadd** | Add damage of a weapon
