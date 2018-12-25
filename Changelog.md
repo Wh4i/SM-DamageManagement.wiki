@@ -15,7 +15,7 @@
   * Changed File Name from "damagemultiplier" **to** "damagemanage"
   * Damage can be now multiplied or/and added
   * Weapons can now have damage multiplied or/and added
-  * Renamed all commands (added/moved mult at the end of commands that multiply damage)
+  * Renamed all commands (added/moved "mult" at the end of commands that multiply damage)
   * Rename 2 ConVars :
 	- sm_damagemult_version **to** sm_damagemanage_version
 	- sm_damagemult_enable **to** sm_damagemanage_enable
