@@ -118,4 +118,4 @@
 ### Both
 > **Name** | **Description** 
 > ---- | ----- 
-> [**sm_dmgweaponresetall**]((https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#both-1) | Reset the damage multiplier/additionnal of **ALL** weapons
+> [**sm_dmgweaponresetall**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#both-1) | Reset the damage multiplier/additionnal of **ALL** weapons
