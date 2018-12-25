@@ -104,7 +104,7 @@
 > ---- | ----- 
 > **sm_dmgweaponadd** | Add damage of a weapon
 > **sm_dmgweaponresetadd** | Reset the damage additionnal of a weapon
-> **sm_dmgweaponresetalladd** | Reset the damage additionnal of all weapons
+> **sm_dmgweaponresetalladd** | Reset the damage additionnal of **ALL** weapons
 > **sm_getdmgweaponadd** | Get the damage additionnal of a weapon
 
 ### Damage Multiplier
@@ -112,10 +112,10 @@
 > ---- | ----- 
 > **sm_dmgweaponmult** | Multiply the damage of a weapon
 > **sm_dmgweaponresetmult** | Reset the damage multiplier of a weapon
-> **sm_dmgweaponresetallmult** | Reset the damage multiplier of all weapons
+> **sm_dmgweaponresetallmult** | Reset the damage multiplier of **ALL** weapons
 > **sm_getdmgweaponmult** | Get the damage multiplier of a weapon
 
 ### Both
 > **Name** | **Description** 
 > ---- | ----- 
-> **sm_dmgweaponresetall** | Reset the damage multiplier/additionnal of all weapons
+> **sm_dmgweaponresetall** | Reset the damage multiplier/additionnal of **ALL** weapons
