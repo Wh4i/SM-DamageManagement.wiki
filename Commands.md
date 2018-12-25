@@ -1,10 +1,18 @@
 # **_Contents_**
   * [**Comands List**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-list)
     * [**Players**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#players-)
+      * [**Damage Additionnal**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal)
+      * [**Damage Multiplier**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier)
     * [**Weapons**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#weapons-)
+      * [**Damage Additionnal**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-1)
+      * [**Damage Multiplier**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier-1)
   * [**Comands Description**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-description)
     * [**Players**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#players--1)
+      * [**Damage Additionnal**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2)
+      * [**Damage Multiplier**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier-2)
     * [**Weapons**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#weapons--1)
+      * [**Damage Additionnal**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-3)
+      * [**Damage Multiplier**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-multiplier-3)
 
 # [``Commands List``](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#commands-description)
 * ## Players [**^**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#contents)
@@ -12,12 +20,12 @@
 > **Name** | **Usage** | **Usage2** | **Flags**
 > ---- | ----- | ------ | ------ |
 > [**sm_dmgadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2) | **\<target\>** **\<value\>** | **\<value\>** | **Slay** (f)
-> [**sm_dmgweakadd**]((https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2)) | **\<target\>** **\<value\>** | **\<value\>** | **Slay** (f) 
-> **sm_dmgresetadd** | **\<target\>** | **\<nothing\>** | **Slay** (f)
-> **sm_dmgweakresetadd** | **\<target\>** | **\<nothing\>** | **Slay** (f)
-> **sm_dmgresetalladd** | **\<target\>** | **\<nothing\>** | **Slay** (f)
-> **sm_getdmgadd** | **\<target\>** | **\<nothing\>** | **Slay** (f)
-> **sm_getdmgweakadd** | **\<target\>** | **\<nothing\>** | **Slay** (f)
+> [**sm_dmgweakadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2) | **\<target\>** **\<value\>** | **\<value\>** | **Slay** (f) 
+> [**sm_dmgresetadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2) | **\<target\>** | **\<nothing\>** | **Slay** (f)
+> [**sm_dmgweakresetadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2) | **\<target\>** | **\<nothing\>** | **Slay** (f)
+> [**sm_dmgresetalladd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2) | **\<target\>** | **\<nothing\>** | **Slay** (f)
+> [**sm_getdmgadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2) | **\<target\>** | **\<nothing\>** | **Slay** (f)
+> [**sm_getdmgweakadd**](https://github.com/Wh4i/SM-DamageManagement/wiki/Commands/#damage-additionnal-2) | **\<target\>** | **\<nothing\>** | **Slay** (f)
 
 ### Damage Multiplier
 > **Name** | **Usage** | **Usage2** | **Flags**
