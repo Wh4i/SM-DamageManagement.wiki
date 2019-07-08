@@ -7,9 +7,7 @@
   * [**v1.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/changelog/#v100-10112018)
 
 # v2.0
-* # v2.0.x (xx/xx/xxxx)
-### > **Comming Soon**
-* # v2.0.0 (15/12/2018)
+* # v2.0.0 (15 Dec 2018)
   * Improved code
   * Changed Plugin Name from "Damage Multiplier" **to** "Damage Manage"
   * Changed File Name from "damagemultiplier" **to** "damagemanage"
@@ -41,5 +39,5 @@
 	- sm_getdmgweaponadd
 
 # v1.0
-* # v1.0.0 (10/11/2018)
+* # v1.0.0 (10 Nov 2018)
   * Initial Release
