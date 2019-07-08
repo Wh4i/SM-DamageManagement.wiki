@@ -1,7 +1,6 @@
 # Release Version (DD/MM/YYYY)
 # Contents
 * [**v2.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/changelog/#v20)
-  * [**v2.0.x**](https://github.com/Wh4i/SM-DamageManagement/wiki/changelog/#v20x-xxxxxxxx)
   * [**v2.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/changelog/#v200-15122018)
 * [**v1.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/changelog/#v10)
   * [**v1.0.0**](https://github.com/Wh4i/SM-DamageManagement/wiki/changelog/#v100-10112018)
